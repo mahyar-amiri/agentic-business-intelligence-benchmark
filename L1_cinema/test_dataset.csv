@@ -1,0 +1,41 @@
+id,level,input
+101,easy,What were the total sales for the action genre?
+102,easy,How many online tickets were sold?
+103,easy,How many invoices were recorded with cash payment?
+104,easy,What is the total number of VIP tickets sold at the Liberty branch?
+105,easy,What is the total revenue from VIP tickets?
+106,easy,What is the revenue of the Central branch?
+107,easy,How many invoices were paid in cash?
+108,easy,How many tickets were sold on 2025-07-18?
+109,easy,How many tickets were sold at the Riverside branch?
+110,easy,How many tickets were sold for the movie Avatar?
+111,medium,Which movie sold the most VIP tickets at the Riverside branch?
+112,medium,Which movie had the highest number of ticket sales in November?
+113,medium,"How many invoices over 500,000 currency units occurred at the Liberty branch?"
+114,medium,What is the average number of tickets per invoice for credit payments?
+115,medium,Which genre sold the most VIP tickets?
+116,medium,How many VIP tickets were sold for the movie The Matrix compared to regular tickets?
+117,medium,What is the percentage of online sales compared to in-person sales for the movie Joker?
+118,medium,Which movie generated the highest revenue from credit payments?
+119,medium,What is the average price of tickets sold at the Hillcrest branch?
+120,medium,Which movie had the highest number of ticket sales on 2025-08-05?
+121,medium,What is the average number of tickets per invoice for cash payments?
+122,medium,Which branch had the highest revenue?
+123,medium,What is the percentage of online sales compared to in-person sales for the movie The Godfather?
+124,medium,What were the total sales of drama movies on 2025-07-20?
+125,medium,What is the total revenue of comedy movies at the Central branch?
+126,hard,What is the sales forecast for the comedy genre in 2026 based on January data?
+127,hard,What are the top three best-selling movies by number of tickets sold at each branch?
+128,hard,What was the daily sales trend for The Terminator at the Union Square branch in June 2025?
+129,hard,Is there a correlation between buying VIP tickets and payment method (cash or credit) for fantasy movies?
+130,hard,What was the daily sales trend for Rocky at the Central branch in July 2025?
+131,hard,What is the sales forecast for the fantasy genre in 2026 based on data from the last month of 2025 (December 2025)?
+132,hard,Which hour of the day had the highest ticket sales for fantasy movies?
+133,hard,How does the average revenue per invoice compare between online and in-person purchases in the first week of July 2025?
+134,hard,How does the sales trend of VIP tickets vary by day of the week at the Union Square branch?
+135,hard,How do ticket price changes affect the total daily revenue of the Riverside branch?
+136,hard,How does revenue from online vs. in-person sales compare for the romance genre across different branches?
+137,hard,What are the top three best-selling movies by number of tickets sold paid by credit?
+138,hard,What is the relationship between ticket price and the number of tickets purchased on an invoice at the Central branch?
+139,hard,How are the sales of the movie Halloween distributed across the different branches on weekends in 2025?
+140,hard,Which hour of the day had the highest ticket sales for romance movies?

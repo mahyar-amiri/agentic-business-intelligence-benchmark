@@ -1,0 +1,41 @@
+id,level,input
+301,easy,What are the full name and join date of the author with ID 70?
+302,easy,Has the article titled "Tutorial on Comprehensive Python" been published?
+303,easy,How many authors are there by gender?
+304,easy,How many articles have been published by the author with ID 30?
+305,easy,When did author Linda Miller join?
+306,easy,How many published articles are there in total on the platform?
+307,easy,How many authors have the first name Matthew?
+308,easy,What is the publication status of article ID 19?
+309,easy,When was the article titled "Getting Started with Introductory Security" published?
+310,easy,Which articles are in draft status?
+311,medium,How many authors have written articles about Artificial Intelligence?
+312,medium,What percentage of all articles by Nancy Jones are published?
+313,medium,Which author has the highest number of draft articles?
+314,medium,"What is the distribution of article statuses (published, draft, archived) for author Steven Clark?"
+315,medium,What is the shortest time span (in days) between an author's join date and the publication date of their first article?
+316,medium,How many articles were published in January 2023?
+317,medium,What is the average number of published articles by male authors?
+318,medium,How many draft articles were written by female authors?
+319,medium,What are the titles of the published articles by Lisa Walker?
+320,medium,How many published articles does author Matthew Moore have?
+321,medium,Which author has written the most articles about Security?
+322,medium,How many archived articles were written by male authors?
+323,medium,Which authors joined in 2025 and have at least one published article?
+324,medium,"How many articles contain the word ""Linux"" in their title?"
+325,medium,How many authors have not submitted any articles on the platform?
+326,hard,"How does the number of beginner-level articles (containing ""Introductory"" or ""for Beginners"" in the title) compare with advanced-level articles (containing ""Advanced"") from 2021 to 2025?"
+327,hard,How does the publication-hour pattern (first half of the day vs. second half of the day) compare between female and male authors?
+328,hard,What is the relationship between authors' join year (from 2021 to 2025) and the average total number of articles they have written?
+329,hard,Identify the top 5 authors by number of published articles and analyze each one's share of total published articles on the platform.
+330,hard,Which topics in article titles have the highest rate of remaining in draft status across all articles?
+331,hard,Analyze the activity cycle of author Emily Garcia from her join date through the publication and archiving of her articles across different months.
+332,hard,"Compare the performance of female and male authors by total number of articles in each status: published, draft, and archived."
+333,hard,Analyze the monthly trend of article publications in 2022.
+334,hard,Analyze how prolific authors (with more than 8 articles) focus on different topics compared to other authors.
+335,hard,Analyze the monthly trend of article publications in 2024.
+336,hard,Analyze the annual trend of article publications on Artificial Intelligence and Machine Learning from 2021 to 2025.
+337,hard,"Compare the distribution of publication statuses between educational articles (titles starting with ""Tutorial on"" or ""Guide to"") and analytical articles (titles starting with ""Analysis of"", ""Review of"", or ""Critique of"")."
+338,hard,Analyze the monthly trend of article publications in 2024 broken down by author gender.
+339,hard,Compare the average time span (in days) between author join date and article publication date for published versus archived articles.
+340,hard,Compare the number of published and archived articles between Data Mining and Machine Learning.

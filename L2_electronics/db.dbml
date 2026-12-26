@@ -1,0 +1,74 @@
+Enum phone_brand {
+  "Apple"
+  "Google"
+  "Samsung"
+  "Xiaomi"
+}
+
+Enum phone_os {
+  "Android"
+  "iOS"
+}
+
+Enum laptop_brand {
+  "ASUS"
+  "Acer"
+  "Dell"
+  "HP"
+  "Lenovo"
+  "MSI"
+}
+
+Enum watch_brand {
+  "Apple"
+  "Huawei"
+  "Samsung"
+  "Sony"
+  "Xiaomi"
+}
+
+Table phones {
+  id               varchar        [primary key, note: "Invoice id – format: ####, 4 random digits, first digit ≠ 0"]
+  brand            phone_brand    [note: "Smartphone manufacturer brand (one of the 4 predefined phone brands)"]
+  model            varchar        [note: "Commercial model name or series (e.g., 'Redmi Note 13', 'Galaxy S22')"]
+  battery_capacity integer        [note: "Battery capacity in mAh (ranging from 1700 to 6000 mAh)"]
+  screen_size      decimal(3,2)   [note: "Display diagonal size in inches (ranging from 4.70 to 7.60 inches)"]
+  os               phone_os       [note: "Operating system installed on the device – 'Android' or 'iOS'"]
+
+  Records {
+    '5013', 'Xiaomi', 'Redmi Note 13', 5000, 6.67, 'Android'
+    '9069', 'Samsung', 'Galaxy M55', 5000, 6.67, 'Android'
+    '2520', 'Apple', 'iPhone 15 Pro Max', 4441, 6.70, 'iOS'
+  }
+}
+
+Table laptops {
+  id      varchar        [primary key, note: "Invoice id – format: ####, 4 random digits, first digit ≠ 0"]
+  brand   laptop_brand   [note: "Laptop manufacturer brand (one of the 6 predefined laptop brands)"]
+  model   varchar        [note: "Full commercial model name or series identifier (e.g., 'Victus 15-fa2318TX')"]
+  cpu     varchar        [note: "Processor model and series (e.g., 'Intel Core i7-13620H', 'AMD Ryzen 7 7435HS')"]
+  ram     integer        [note: "Installed RAM memory capacity in GB (from 4 to 96 in GB)"]
+  storage integer        [note: "Internal solid-state storage capacity in GB (from 128 to 6144 in GB)"]
+
+  Records {
+    '7340', 'ASUS', 'ROG Strix G16 G614PR-RV161W', 'AMD Ryzen 9 8940HX', 16, 1024
+    '9505', 'MSI', 'Katana 15 HX 14XWGK', 'Intel Core i9-14900HX', 16, 1024
+    '3177', 'Acer', 'NITRO V15-ANV15-51-51H9', 'Intel Core I5-13420H', 8, 512
+  }
+}
+
+Table smart_watches {
+  id               varchar        [primary key, note: "Invoice id – format: ####, 4 random digits, first digit ≠ 0"]
+  brand            watch_brand    [note: "Smartwatch manufacturer brand (one of the 5 predefined watch brands)"]
+  model            varchar        [note: "Smartwatch product name or series (e.g., 'Watch Series 7', 'Galaxy Watch 4')"]
+  display_size     decimal(2,1)   [note: "Screen display diagonal size in inches (ranging from 1.3 to 1.9 inches)"]
+  water_resistance integer        [note: "Water resistance depth rating in meters (standard ratings: 30 or 50 meters)"]
+  battery_life     decimal        [note: "Typical battery operating life on a single charge in days (ranging from 0.75 to 16 days)"]
+  gps              varchar        [note: "Whether GPS satellite tracking is built-in ('Yes' or 'No')"]
+
+  Records {
+    '3289', 'Apple', 'Watch Series 7', 1.9, 50, 0.75, 'Yes'
+    '8329', 'Samsung', 'Galaxy Watch 4', 1.4, 50, 1.6666666666666667, 'Yes'
+    '8304', 'Huawei', 'Watch 3 Pro', 1.4, 50, 14, 'Yes'
+  }
+}

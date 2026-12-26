@@ -1,0 +1,44 @@
+Enum BranchEnum {
+  "brooklyn"
+  "queens"
+  "harlem"
+  "soho"
+  "chelsea"
+}
+
+Enum ProviderEnum {
+  "apex_fuels"
+  "summit_fuels"
+  "horizon_fuels"
+  "skyline_fuels"
+  "pioneer_fuels"
+  "keystone_fuels"
+}
+
+Enum FuelTypeEnum {
+  "gasoline"
+  "diesel"
+}
+
+Enum PaymentEnum {
+  "cash"
+  "card"
+}
+
+Table fuel_sales {
+  id                    varchar(4)    [primary key, note: "Transaction id – unique 4-digit number"]
+  branch                BranchEnum    [note: "Gas station branch"]
+  provider              ProviderEnum  [note: "Fuel provider"]
+  fuel_type             FuelTypeEnum  [note: "Type of fuel purchased – 'gasoline' or 'diesel'"]
+  fuel_amount           decimal(4,1)  [note: "Amount of fuel purchased in liters; decimal value between 5.0 and 50.0"]
+  unit_price            int           [note: "Price of one liter in currency units; base price depends on fuel type and provider, plus 500 * random value from 1 to 10"]
+  total                 int           [note: "Total transaction amount in currency units; calculated as `fuel_amount` * `unit_price`"]
+  payment               PaymentEnum   [note: "Payment method – 'cash' or 'card'"]
+  transaction_datetime  varchar(16)   [note: "Transaction date and time in Gregorian format (2025-mm-dd hh:mm)"]
+
+Records {
+    '4044', 'brooklyn', 'apex_fuels', 'gasoline', 32.5, 47500, 1543750, 'card', '2025-01-08 10:15'
+    '2122', 'queens', 'summit_fuels', 'diesel', 48.0, 41500, 1992000, 'cash', '2025-02-17 14:45'
+    '2113', 'harlem', 'horizon_fuels', 'gasoline', 25.5, 48000, 1224000, 'card', '2025-03-21 18:30'
+  }
+}

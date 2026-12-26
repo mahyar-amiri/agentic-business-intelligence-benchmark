@@ -1,0 +1,39 @@
+Enum GenderEnum {
+  "m" [note: "Male"]
+  "f" [note: "Female"]
+}
+
+Enum StatusEnum {
+  "p" [note: "Published"]
+  "d" [note: "Draft"]
+  "a" [note: "Archived"]
+}
+
+Table authors {
+  id          integer      [primary key, note: "Unique identifier for the author"]
+  first_name  varchar      [note: "Author's first name"]
+  last_name   varchar      [note: "Author's last name"]
+  gender      GenderEnum   [note: "Author's gender ('m' for male, 'f' for female)"]
+  join_date   varchar      [note: "Date when the author joined the platform (Gregorian: YYYY-MM-DD)"]
+
+  Records {
+    161, 'Jennifer', 'Wilson', 'f', '2025-07-23'
+    198, 'Lisa', 'Harris', 'f', '2024-02-20'
+    70, 'Joseph', 'Martin', 'm', '2021-09-06'
+  }
+}
+
+Table articles {
+  id               integer     [primary key, note: "Unique identifier for the article"]
+  author_id        integer     [not null, ref: > authors.id, note: "Foreign key referencing the article's author"]
+  title            varchar     [note: "Title of the article"]
+  content          text        [note: "Full content/body of the article"]
+  published_date   varchar     [note: "Date and time the article was published (Gregorian: YYYY-MM-DD HH:mm); null for drafts"]
+  status           StatusEnum  [note: "Publication status ('p' for Published, 'd' for Draft, 'a' for Archived)"]
+
+  Records {
+    1, 81, 'Applications of Introductory Web Development', '...', '2025-01-13 11:55', 'a'
+    2, 199, 'Tutorial on Introductory Philosophy', '...', '2024-09-06 21:49', 'a'
+    3, 165, 'Comparison of Comprehensive Security', '...', '2022-08-15 22:09', 'a'
+  }
+}

@@ -1,0 +1,41 @@
+id,level,input
+001,easy,What were the total sales of the Queens branch?
+002,easy,What is the total amount of fuel sold by Summit Fuels?
+003,easy,How many transactions were recorded with card payment?
+004,easy,What is the total amount of gasoline sold by Summit Fuels?
+005,easy,Who is the provider in transaction 4840?
+006,easy,What were the total sales of Horizon Fuels?
+007,easy,What is the total revenue from gasoline sales?
+008,easy,How many transactions are for diesel fuel?
+009,easy,What are the fuel type and amount in transaction 7797?
+010,easy,How many transactions did the SoHo branch have?
+011,medium,What percentage of all transactions at the SoHo branch were card payments?
+012,medium,Which branch had the highest number of gasoline transactions?
+013,medium,What were the total sales of Apex Fuels on 2025-08-20?
+014,medium,What is the average price per liter of gasoline sold at the Brooklyn branch?
+015,medium,What is the average revenue per transaction on 2025-02-17?
+016,medium,Which provider generated the highest revenue from cash payments?
+017,medium,What is the minimum fuel amount per transaction for cash payments?
+018,medium,"How many transactions between 1,000,000 and 2,000,000 currency units occurred at the Harlem branch?"
+019,medium,Which provider had the highest diesel sales?
+020,medium,How many gasoline transactions occurred at the Harlem branch?
+021,medium,How many transactions with a fuel volume greater than 37 liters occurred at the Queens branch?
+022,medium,What is the average price per liter of fuel sold at the SoHo branch?
+023,medium,What was the largest fuel volume in a single transaction at the Harlem branch?
+024,medium,"How many transactions over 2,000,000 currency units occurred at the Queens branch?"
+025,medium,What was the largest gasoline volume in a single transaction at the Chelsea branch?
+026,hard,How are gasoline sales distributed among the different providers on 2025-03-20?
+027,hard,What was the daily sales trend for Pioneer Fuels at the Brooklyn branch in September 2025?
+028,hard,How does the Chelsea branch compare to the other branches in terms of daily revenue?
+029,hard,Which hour of the day had the highest fuel sales for the Queens branch?
+030,hard,Which branch had the largest daily fluctuations in diesel sales?
+031,hard,What is the relationship between the amount of fuel purchased and the transaction time at the Harlem branch?
+032,hard,How does revenue from gasoline sales compare between cash and card payments across the different branches?
+033,hard,How does the average sale per transaction for Keystone Fuels compare across the different branches?
+034,hard,What is the effect of card payment on the volume of fuel purchased on 2025-03-20?
+035,hard,Which three transactions have the highest fuel volume paid by card?
+036,hard,Is there a correlation between purchasing diesel and payment method for Summit Fuels?
+037,hard,How does the trend of gasoline sales vary by day of the week at the Queens branch?
+038,hard,What is the relationship between the amount of fuel purchased and the transaction time at the SoHo branch?
+039,hard,What is the diesel sales forecast for January 2026 based on January 2025 data?
+040,hard,Is there a correlation between fuel volume above 20 liters and payment method?

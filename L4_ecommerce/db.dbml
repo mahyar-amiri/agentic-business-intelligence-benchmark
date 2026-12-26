@@ -1,0 +1,91 @@
+Enum order_status {
+  "PENDING"
+  "PROCESSING"
+  "SHIPPED"
+  "DELIVERED"
+  "CANCELLED"
+}
+
+Enum payment_status {
+  "PAID"
+  "UNPAID"
+  "REFUNDED"
+}
+
+Enum payment_method {
+  "CREDIT_CARD"
+  "DEBIT_CARD"
+  "CASH_ON_DELIVERY"
+  "BANK_TRANSFER"
+}
+
+Enum product_category {
+  "smartphone"
+  "laptop"
+  "home_appliances"
+  "clothing"
+  "books"
+  "stationery"
+  "computer_accessories"
+  "cameras"
+  "toys"
+}
+
+Table customers {
+  id integer        [primary key, note: "Unique identifier for the customer in the e-commerce platform"]
+  full_name varchar [note: "Full name of the customer"]
+
+  Records {
+    1, 'Karen Martin'
+    2, 'William Harris'
+    3, 'James Clark'
+  }
+}
+
+Table products {
+  id integer                [primary key, note: "Unique identifier for the product catalog item"]
+  category product_category [not null, note: "Category of the product"]
+  name varchar              [note: "Name of the product"]
+  description text          [note: "Comprehensive detailed description of the product features"]
+  price integer             [note: "Current selling price of the product in currency units"]
+  stock_quantity integer    [note: "Current available physical inventory quantity in stock"]
+  is_active boolean         [note: "Flag indicating whether the product is currently active and available for sale"]
+
+  Records {
+    1, 'laptop', 'HP Shirt Model A', 'Description of HP Shirt Model A', 3810000, 63, 1
+    2, 'computer_accessories', 'ASUS Camera Pro', 'Description of ASUS Camera Pro', 1313000, 80, 1
+    3, 'home_appliances', 'Sony Headphones Plus', 'Description of Sony Headphones Plus', 206000, 80, 1
+  }
+}
+
+Table orders {
+  id integer                    [primary key, note: "Unique identifier for the customer order"]
+  customer_id integer           [not null, ref: > customers.id, note: "Foreign key reference to the customer who placed the order"]
+  order_date datetime           [note: "Date and time the order was created. Dates and times are in Gregorian format, years 2021–2025"]
+  total_amount integer          [note: "Total financial value of the order in currency units"]
+  status order_status           [note: "Current lifecycle status of the order (e.g., Pending, Shipped)"]
+  payment_status payment_status [note: "Current status of the customer's payment transaction"]
+  payment_method payment_method [note: "Financial payment method used by the customer"]
+  shipping_address text         [note: "Complete physical shipping address used for delivering this order"]
+
+  Records {
+    1, 151, '2022-03-19 16:13', 21226554, 'SHIPPED', 'REFUNDED', 'CREDIT_CARD', '85 Washington Square, Chicago'
+    2, 42, '2025-08-23 11:09', 321429, 'PROCESSING', 'UNPAID', 'CREDIT_CARD', '55 Washington Square, San Diego'
+    3, 151, '2024-10-02 08:04', 12905059, 'PROCESSING', 'UNPAID', 'CASH_ON_DELIVERY', '18 Washington Square, Philadelphia'
+  }
+}
+
+Table order_items {
+  id integer         [primary key, note: "Unique identifier for the individual line item within an order"]
+  order_id integer   [not null, ref: > orders.id, note: "Foreign key reference to the parent order"]
+  product_id integer [not null, ref: > products.id, note: "Foreign key reference to the purchased product"]
+  quantity integer   [note: "Number of units of the product purchased in this line item"]
+  unit_price integer [note: "Price per single unit of the product at the time of purchase in currency units"]
+  subtotal integer   [note: "Calculated subtotal for this line item (Quantity × Unit Price) in currency units"]
+
+  Records {
+    1, 1, 152, 1, 100064, 100064
+    2, 1, 118, 1, 2471682, 2471682
+    3, 1, 167, 2, 4012439, 8024878
+  }
+}

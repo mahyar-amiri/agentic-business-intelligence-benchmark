@@ -1,0 +1,43 @@
+Enum BranchEnum {
+  "central"
+  "liberty"
+  "union_square"
+  "riverside"
+  "hillcrest"
+}
+
+Enum GenreEnum {
+  "action"
+  "romance"
+  "drama"
+  "comedy"
+  "horror"
+  "fantasy"
+}
+
+Enum PaymentEnum {
+  "credit"
+  "cash"
+}
+
+Table cinema {
+  id                varchar      [primary key, note: "Invoice id – format: ####, 4 random digits, first digit ≠ 0"]
+  branch            BranchEnum   [note: "Cinema branch (one of the five predefined branch names)"]
+  movie             varchar      [note: "Title of the movie sold"]
+  genre             GenreEnum    [note: "Main genre of the movie (label)"]
+  date              varchar      [note: "Scheduled screening date in Gregorian format (YYYY-MM-DD). Use only for questions about when a film was shown. Sale and purchase dates come from purchase_datetime."]
+  time              varchar      [note: "Scheduled screening clock time (24-hour HH:mm). Use only for screening times. Sale and purchase hours come from purchase_datetime."]
+  vip               boolean      [note: "True (1) if the seat is a VIP seat; otherwise false (0)"]
+  price             bigint       [note: "Base unit ticket price in currency units (100,000 to 150,000)"]
+  quantity          int          [note: "Number of tickets on this invoice (1 to 5). Use SUM(quantity) to count tickets sold across invoices, including when ranking films or hours by ticket sales."]
+  total             bigint       [note: "Total amount paid for this invoice in currency units, including any VIP surcharge. SUM(total) is sales revenue. Average amount paid per individual ticket is SUM(total) / SUM(quantity), with decimal division."]
+  online            boolean      [note: "True (1) if purchased online, false (0) if bought in-person"]
+  payment           PaymentEnum  [note: "Payment method – 'credit' or 'cash'"]
+  purchase_datetime varchar      [note: "Actual ticket purchase and invoice timestamp in Gregorian YYYY-MM-DD HH:mm. Use this column for sales dates, months, days of week, and hours unless the question explicitly asks about screenings. In SQLite, substr(purchase_datetime, 1, 10) gives the purchase date and substr(purchase_datetime, 12, 2) the purchase hour. Weekend is Saturday and Sunday. Dates are Gregorian, so SQLite strftime('%w', substr(purchase_datetime, 1, 10)) works directly."]
+
+  Records {
+    1045, 'central', 'Interstellar', 'fantasy', '2025-06-15', '18:30', 1, 120000, 2, 480000, 1, 'cash', '2025-06-13 14:22'
+    2381, 'hillcrest', 'Joker', 'drama', '2025-11-20', '21:00', 0, 150000, 3, 450000, 0, 'credit', '2025-11-18 09:45'
+    8924, 'liberty', 'Braveheart', 'action', '2025-02-10', '16:45', 0, 100000, 1, 100000, 1, 'cash', '2025-02-08 20:10'
+  }
+}

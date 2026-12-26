@@ -1,0 +1,41 @@
+id,level,input
+401,easy,What is the full shipping address for order ID 72?
+402,easy,What products and in which categories has customer John Walker purchased in total?
+403,easy,How many customers have placed at least 5 orders?
+404,easy,"What are the name, description, and category of the product with ID 2?"
+405,easy,How many products in the product list are inactive?
+406,easy,What is the earliest order date and time in the database?
+407,easy,What is the status of order ID 99?
+408,easy,"What are the ID, customer name, and amount of each order placed on 2023/01/21?"
+409,easy,What is the recorded unit price (in currency units) for each item in order ID 12?
+410,easy,Which active products have the highest current stock quantity?
+411,medium,"In 2025, which three months had the highest number of orders for products in the ""books"" category? Display those three months along with the number of orders placed in each month, in descending order."
+412,medium,Which customer IDs and names have never placed an order?
+413,medium,How many delivered orders still have a payment status of unpaid?
+414,medium,Which customers have at least four different shipping destinations recorded across their orders?
+415,medium,What is the number of orders broken down by the hour they were placed?
+416,medium,"Which products were ordered in at least two separate orders on the same day? For each case, provide the product name, date, and number of distinct orders."
+417,medium,"In how many order line items was the unit price at purchase higher than the product's current price?"
+418,medium,Which customers have placed at least three orders and used the same payment method in all of their orders?
+419,medium,What is the average amount of orders paid by bank transfer?
+420,medium,What is the total revenue from selling products in the books category?
+421,medium,In each year, how many customers placed their very first recorded order? Count each customer only in the year of their first order.
+422,medium,What was the highest order amount in August 2021?
+423,medium,How many orders contain at least two distinct products that all belong to the same category?
+424,medium,Which customers placed at least one delivered order and at least one cancelled order in 2023?
+425,medium,Which five active products have the highest inventory value (current price × stock quantity)?
+426,hard,How are order statuses distributed among orders that contain at least 4 distinct products?
+427,hard,Compare the total revenue of processing orders between the laptop and smartphone categories.
+428,hard,Which products in the books category have contributed the most to generating delivered orders?
+429,hard,Which customers chose a different payment method in their first and last orders (by order time)? Show the payment method for both orders.
+430,hard,Which products in the home appliances category have had the highest return or refund rate?
+431,hard,"If each product's current stock is used to fulfill all pending and processing orders, which products in the books category face a stock shortage? For each product, report the name, required units, current stock, and shortage."
+432,hard,What is the monthly sales trend forecast for 2026 based on monthly data from 2021 to 2025?
+433,hard,What is the best-selling product in the books category in each year?
+434,hard,Analyze the monthly sales trend of total product amounts for the books category in 2025.
+435,hard,Analyze the correlation between choosing bank transfer as the payment method and order cancellations across different cities.
+436,hard,Which products have been ordered by the same customer in more than two of their orders?
+437,hard,What other categories do customers who purchased from the cameras category most frequently buy along with it?
+438,hard,How does the distribution of payment methods in cancelled orders compare to that in processing orders?
+439,hard,Which product categories had an increase in units sold in 2025 compared to 2024, and by how much?
+440,hard,Which customers have the highest lifetime value based on the total amount of paid orders?
